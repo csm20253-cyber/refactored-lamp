@@ -1,0 +1,1 @@
+// Authentication utility functions for AI tools.
